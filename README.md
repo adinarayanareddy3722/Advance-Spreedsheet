@@ -1,5 +1,3 @@
-# Advance-Spreedsheet
-
 # Advanced Spreadsheet Dashboard
 
 An Excel-based sales analytics and financial forecasting dashboard built for a fictional wholesale business selling five product lines (Megawidget, Hyperwotsit, Ultrathing, Gigastuff, Superwossname). The workbook covers the full pipeline from raw, messy source data to a fully interactive, VBA-driven dashboard with cash flow forecasting and scenario analysis.
